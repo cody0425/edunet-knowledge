@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "kaohsiung",
+    "name": "高雄市",
+    "en": "KAOHSIUNG",
+    "topic": "從集中服務到智慧維運",
+    "tags": [
+      "智慧網管",
+      "單一認證",
+      "AI教學"
+    ],
+    "videos": [
+      [
+        "IMG_9689",
+        763.912,
+        "成果報告與委員意見",
+        [
+          120.02,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          43.95
+        ]
+      ],
+      [
+        "IMG_9690",
+        478.47,
+        "現場答覆與書面審查",
+        [
+          120.02,
+          120.0,
+          120.0,
+          118.49000000000001
+        ]
+      ]
+    ],
+    "summary": "高雄市報告及答詢摘錄",
+    "reader": "校園數位基礎建設_主題式知識讀本",
+    "image": "簡報畫面/S03_校園網路探照燈.jpg",
+    "points": [
+      [
+        "集中服務",
+        "以單一認證、校網集中及教育百寶箱支援師生與學校。"
+      ],
+      [
+        "主動維運",
+        "網路直通車與探照燈串接偵測、告警及到校協助。"
+      ],
+      [
+        "教學應用",
+        "E-game與AI學習助手支持程式學習，搭配教師增能。"
+      ],
+      [
+        "當時規劃",
+        "第五代聯防、100G與AI網管須依後續建置及驗收確認。"
+      ]
+    ],
+    "note": "不同服務與IPv6統計的學校母體不同；97次為服務次數。",
+    "chapters": [
+      {
+        "stem": "IMG_9689",
+        "time": 75,
+        "label": "單一認證與集中服務"
+      },
+      {
+        "stem": "IMG_9689",
+        "time": 115,
+        "label": "E-game與AI學習助手"
+      },
+      {
+        "stem": "IMG_9689",
+        "time": 170,
+        "label": "主動監測與到校服務"
+      },
+      {
+        "stem": "IMG_9689",
+        "time": 255,
+        "label": "網路、虛擬化與機房"
+      },
+      {
+        "stem": "IMG_9689",
+        "time": 295,
+        "label": "資安與網站無障礙"
+      },
+      {
+        "stem": "IMG_9689",
+        "time": 345,
+        "label": "116年精進規劃"
+      },
+      {
+        "stem": "IMG_9690",
+        "time": 30,
+        "label": "AI網管與快取改善答覆"
+      },
+      {
+        "stem": "IMG_9690",
+        "time": 195,
+        "label": "IPv6統計口徑"
+      },
+      {
+        "stem": "IMG_9690",
+        "time": 310,
+        "label": "eduroam改善回覆"
+      },
+      {
+        "stem": "IMG_9690",
+        "time": 365,
+        "label": "頻寬升速條件"
+      },
+      {
+        "stem": "IMG_9690",
+        "time": 395,
+        "label": "330校與到校服務"
+      },
+      {
+        "stem": "IMG_9690",
+        "time": 445,
+        "label": "第五代聯防及AI驗證規劃"
+      }
+    ],
+    "drive": {
+      "folder": "https://drive.google.com/drive/folders/1vyHYj-kN8Npu6dKGxaxdb7kGnku0Hnqk",
+      "summary": {
+        "id": "1Xm7imiMQPLNU2yOQwL56s3g0pdx0yW-9",
+        "url": "https://docs.google.com/document/d/1Xm7imiMQPLNU2yOQwL56s3g0pdx0yW-9/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "reader": {
+        "id": "1SBrGz2RXf2wqob3i5LdAiGdPbBSAi6Sv",
+        "url": "https://docs.google.com/document/d/1SBrGz2RXf2wqob3i5LdAiGdPbBSAi6Sv/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "videos": {
+        "IMG_9689": {
+          "id": "1rYQdfi8phhaVZ6nCgCkzo0SqldTnbpqF",
+          "url": "https://drive.google.com/file/d/1rYQdfi8phhaVZ6nCgCkzo0SqldTnbpqF/view?usp=drivesdk"
+        },
+        "IMG_9690": {
+          "id": "1su1fhqGj3ezwTtDi_GI9aQRJSemgAELq",
+          "url": "https://drive.google.com/file/d/1su1fhqGj3ezwTtDi_GI9aQRJSemgAELq/view?usp=drivesdk"
+        }
+      }
+    }
+  },
+  {
+    "id": "yilan",
+    "name": "宜蘭縣",
+    "en": "YILAN",
+    "topic": "讓報修經驗成為共享知識",
+    "tags": [
+      "AI客服",
+      "帳號整合",
+      "維運流程"
+    ],
+    "videos": [
+      [
+        "IMG_9692",
+        476.17,
+        "網路服務與委員意見",
+        [
+          120.02,
+          120.0,
+          120.02,
+          116.2
+        ]
+      ],
+      [
+        "IMG_9693",
+        608.988,
+        "補充說明與現場討論",
+        [
+          120.02,
+          120.0,
+          120.0,
+          120.0,
+          129.02
+        ]
+      ]
+    ],
+    "summary": "宜蘭縣報告及現場討論摘要",
+    "reader": "宜蘭縣報告_主題式知識讀本",
+    "image": "宜蘭縣簡報畫面/IMG_9692_detail_5.jpg",
+    "points": [
+      [
+        "升速流程",
+        "以監測門檻、持續觀察及中心通知連結線路升速機制。"
+      ],
+      [
+        "AI客服",
+        "以去識別化叫修資料與本機AI協助排障及知識傳承。"
+      ],
+      [
+        "設備與帳號",
+        "串接GCPW、單一帳號及MDM，延伸至教學與行政支援。"
+      ],
+      [
+        "實務條件",
+        "叫修下降同時受設備汰換影響，人力與授權須一併考量。"
+      ]
+    ],
+    "note": "第一部從報告途中開始；備援復原時間有兩種寫法，尚待確認。",
+    "chapters": [
+      {
+        "stem": "IMG_9692",
+        "time": 0,
+        "label": "線路現況與升速條件"
+      },
+      {
+        "stem": "IMG_9692",
+        "time": 84,
+        "label": "網路拓樸與備援演練"
+      },
+      {
+        "stem": "IMG_9692",
+        "time": 198,
+        "label": "網路管理與知識傳承"
+      },
+      {
+        "stem": "IMG_9692",
+        "time": 290,
+        "label": "委員提問與意見"
+      },
+      {
+        "stem": "IMG_9693",
+        "time": 0,
+        "label": "網管、資安、叫修原因與帳號管理補充"
+      },
+      {
+        "stem": "IMG_9693",
+        "time": 196,
+        "label": "教師與行政AI服務"
+      },
+      {
+        "stem": "IMG_9693",
+        "time": 420,
+        "label": "資訊教師支持、空間授權與帳號整合討論"
+      }
+    ],
+    "drive": {
+      "folder": "https://drive.google.com/drive/folders/1JztHENtFhixM5hxRLSJaHyd2ShiQj8qU",
+      "summary": {
+        "id": "1sHnbF127h-vWp8u_mTLzpYG9yGBCSIT9",
+        "url": "https://docs.google.com/document/d/1sHnbF127h-vWp8u_mTLzpYG9yGBCSIT9/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "reader": {
+        "id": "1BUvDhbV2XuiETjsx8D9uY-P98QmZLI9_",
+        "url": "https://docs.google.com/document/d/1BUvDhbV2XuiETjsx8D9uY-P98QmZLI9_/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "videos": {
+        "IMG_9692": {
+          "id": "1dh2sfQNaZ72uslrFbFRpp_FMY0AOfkJE",
+          "url": "https://drive.google.com/file/d/1dh2sfQNaZ72uslrFbFRpp_FMY0AOfkJE/view?usp=drivesdk"
+        },
+        "IMG_9693": {
+          "id": "1nuKvgjLnPKjY-ZuudNMqXwN3bUPPyipf",
+          "url": "https://drive.google.com/file/d/1nuKvgjLnPKjY-ZuudNMqXwN3bUPPyipf/view?usp=drivesdk"
+        }
+      }
+    }
+  },
+  {
+    "id": "nantou",
+    "name": "南投縣",
+    "en": "NANTOU",
+    "topic": "從校端瓶頸回到可驗證的改善",
+    "tags": [
+      "VLAN",
+      "設備更新",
+      "智慧網管"
+    ],
+    "videos": [
+      [
+        "IMG_9694",
+        699.435,
+        "成果報告與委員意見",
+        [
+          120.02,
+          120.0,
+          120.0,
+          136.55,
+          119.47,
+          83.47
+        ]
+      ],
+      [
+        "IMG_9696",
+        486.203,
+        "書面回覆與現場討論",
+        [
+          136.55,
+          119.47,
+          119.47,
+          110.74000000000001
+        ]
+      ]
+    ],
+    "summary": "南投縣報告及現場討論摘要",
+    "reader": "南投縣報告_主題式知識讀本",
+    "image": "南投縣簡報畫面/S04_9694_0155.jpg",
+    "points": [
+      [
+        "內網改善",
+        "以VLAN切割廣播範圍，檢視大量平板上線後的連線問題。"
+      ],
+      [
+        "試辦驗證",
+        "分別觀察CPU、掉包與廣播量，不合併成全縣改善率。"
+      ],
+      [
+        "服務傳承",
+        "結合排障SOP、報修平台、到校服務及團隊業務交接。"
+      ],
+      [
+        "當時規劃",
+        "六年設備更新及AI智慧網管，仍須後續部署與驗收佐證。"
+      ]
+    ],
+    "note": "167校與168校來自不同統計頁；到校服務17場次不等於17所學校。",
+    "chapters": [
+      {
+        "stem": "IMG_9694",
+        "time": 0,
+        "label": "團隊配置與成果起始"
+      },
+      {
+        "stem": "IMG_9694",
+        "time": 56,
+        "label": "頻寬監測與116年升速安排"
+      },
+      {
+        "stem": "IMG_9694",
+        "time": 112,
+        "label": "資安稽核、排障與到校服務"
+      },
+      {
+        "stem": "IMG_9694",
+        "time": 175,
+        "label": "平板普及與VLAN試辦"
+      },
+      {
+        "stem": "IMG_9694",
+        "time": 270,
+        "label": "智慧網管規劃與儀表板展示"
+      },
+      {
+        "stem": "IMG_9694",
+        "time": 360,
+        "label": "機房、六年設備計畫與資安"
+      },
+      {
+        "stem": "IMG_9694",
+        "time": 480,
+        "label": "委員現場意見"
+      },
+      {
+        "stem": "IMG_9696",
+        "time": 0,
+        "label": "人力書面意見回覆"
+      },
+      {
+        "stem": "IMG_9696",
+        "time": 28,
+        "label": "三校VLAN試辦回覆"
+      },
+      {
+        "stem": "IMG_9696",
+        "time": 112,
+        "label": "智慧網管驗收與研習安排"
+      },
+      {
+        "stem": "IMG_9696",
+        "time": 168,
+        "label": "AI查詢構想與部署預估"
+      },
+      {
+        "stem": "IMG_9696",
+        "time": 280,
+        "label": "資安防禦及資料收集的實務限制"
+      }
+    ],
+    "drive": {
+      "folder": "https://drive.google.com/drive/folders/1AIKewz0O0ZNdCmiQ5LEuf-1HKNDpLHlJ",
+      "summary": {
+        "id": "1JfzXPuEvam1sxvi67rOplJIKdcvDg55K",
+        "url": "https://docs.google.com/document/d/1JfzXPuEvam1sxvi67rOplJIKdcvDg55K/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "reader": {
+        "id": "1rcwfFWUGrx8nqu4d_tsCCDnoTlow9ZMG",
+        "url": "https://docs.google.com/document/d/1rcwfFWUGrx8nqu4d_tsCCDnoTlow9ZMG/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "videos": {
+        "IMG_9694": {
+          "id": "1B0SnqZA727yF6XfsAUyQQicc2MkLnkeE",
+          "url": "https://drive.google.com/file/d/1B0SnqZA727yF6XfsAUyQQicc2MkLnkeE/view?usp=drivesdk"
+        },
+        "IMG_9696": {
+          "id": "15Bm_BmBz8lNyx1fUll78HUhr2FVBz35H",
+          "url": "https://drive.google.com/file/d/15Bm_BmBz8lNyx1fUll78HUhr2FVBz35H/view?usp=drivesdk"
+        }
+      }
+    }
+  },
+  {
+    "id": "taipei",
+    "name": "臺北市",
+    "en": "TAIPEI",
+    "topic": "串接網路治理與AI教育支持",
+    "tags": [
+      "酷AI",
+      "無障礙",
+      "骨幹升級"
+    ],
+    "videos": [
+      [
+        "IMG_9695",
+        749.41,
+        "成果報告與委員意見",
+        [
+          136.55,
+          119.47,
+          119.47,
+          119.47,
+          119.47,
+          119.47,
+          15.54
+        ]
+      ],
+      [
+        "IMG_9697",
+        307.112,
+        "書面回覆與現場答詢",
+        [
+          136.55,
+          119.47,
+          51.13
+        ]
+      ]
+    ],
+    "summary": "臺北市報告及現場討論摘要",
+    "reader": "臺北市報告_主題式知識讀本",
+    "image": "臺北市簡報畫面/IMG_9695_detail_285.jpg",
+    "points": [
+      [
+        "環境更新",
+        "骨幹升級與既有服務盤點同步，補強分線監測與復原驗證。"
+      ],
+      [
+        "無障礙流程",
+        "從標章效期管理延伸至公版網站上稿檢查。"
+      ],
+      [
+        "AI與教學",
+        "酷AI、STEAM、倫理教材及教師培力共同支援教學。"
+      ],
+      [
+        "當時規劃",
+        "AI學校認證、光纖到教室與Wi-Fi 7等須保留原定時程。"
+      ]
+    ],
+    "note": "兩段檔號不連續，無法保證無漏錄；平台人次不等於學習成效。",
+    "chapters": [
+      {
+        "stem": "IMG_9695",
+        "time": 0,
+        "label": "115年基礎環境及網站服務"
+      },
+      {
+        "stem": "IMG_9695",
+        "time": 160,
+        "label": "資訊科技、AI與STEAM教育"
+      },
+      {
+        "stem": "IMG_9695",
+        "time": 275,
+        "label": "酷AI與數位學習服務"
+      },
+      {
+        "stem": "IMG_9695",
+        "time": 375,
+        "label": "116年網管、資安及AI政策規劃"
+      },
+      {
+        "stem": "IMG_9695",
+        "time": 498,
+        "label": "委員提問與意見"
+      },
+      {
+        "stem": "IMG_9697",
+        "time": 0,
+        "label": "先回覆書面審查建議"
+      },
+      {
+        "stem": "IMG_9697",
+        "time": 90,
+        "label": "依使用情形調整頻寬"
+      },
+      {
+        "stem": "IMG_9697",
+        "time": 130,
+        "label": "無障礙公版網站與校園郵件回覆"
+      },
+      {
+        "stem": "IMG_9697",
+        "time": 224,
+        "label": "網管更新與資安量化方向"
+      }
+    ],
+    "drive": {
+      "folder": "https://drive.google.com/drive/folders/1lkobnpLp-crs_ZO03pAOEIaYF4GG_9YM",
+      "summary": {
+        "id": "1DD0-Lh2fVgLhOy0WVRhehx6CkYHUoMfq",
+        "url": "https://docs.google.com/document/d/1DD0-Lh2fVgLhOy0WVRhehx6CkYHUoMfq/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "reader": {
+        "id": "1jpaEmTVAkR_UVqZygkYOUhmspWKGVGsM",
+        "url": "https://docs.google.com/document/d/1jpaEmTVAkR_UVqZygkYOUhmspWKGVGsM/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "videos": {
+        "IMG_9695": {
+          "id": "1knH7X7dyG9gp_axbtJLpf84bhJTMouGV",
+          "url": "https://drive.google.com/file/d/1knH7X7dyG9gp_axbtJLpf84bhJTMouGV/view?usp=drivesdk"
+        },
+        "IMG_9697": {
+          "id": "1X2Yv9UZPZefS1ChnG1CMYDMLCsMc_tz_",
+          "url": "https://drive.google.com/file/d/1X2Yv9UZPZefS1ChnG1CMYDMLCsMc_tz_/view?usp=drivesdk"
+        }
+      }
+    }
+  },
+  {
+    "id": "hualien",
+    "name": "花蓮縣",
+    "en": "HUALIEN",
+    "topic": "分年改善與維運傳承",
+    "tags": [
+      "設備更新",
+      "校端支援",
+      "人力傳承"
+    ],
+    "videos": [
+      [
+        "IMG_9699",
+        443.2,
+        "報告與現場討論",
+        [
+          122.02,
+          120.0,
+          120.0,
+          81.2
+        ]
+      ],
+      [
+        "IMG_9700",
+        151.09,
+        "報告與現場討論",
+        [
+          122.02,
+          29.13
+        ]
+      ],
+      [
+        "IMG_9703",
+        192.63,
+        "報告與現場討論",
+        [
+          122.02,
+          70.63
+        ]
+      ]
+    ],
+    "summary": "花蓮縣報告及現場討論摘要",
+    "reader": "花蓮縣報告_主題式知識讀本",
+    "points": [
+      [
+        "更新階段",
+        "127校連網與11校改善範圍分開，4校完工、7校核定不混稱完成。"
+      ],
+      [
+        "校內環境",
+        "骨幹、光纖與無線配置一起看，保留教室端測試。"
+      ],
+      [
+        "支援傳承",
+        "QR Code報修、合約時限、文件與實作支撐人員交接。"
+      ],
+      [
+        "後續規劃",
+        "116年機房與資安分期工作，依預算及驗收追蹤。"
+      ]
+    ],
+    "note": "三段檔號不連續，第一段已在報告途中；自動轉錄是草稿，文字由可核對畫面及發言主題整理，未作逐句人工聽打。",
+    "chapters": [
+      {
+        "stem": "IMG_9699",
+        "time": 0,
+        "label": "連網服務、分期改善與設備供貨"
+      },
+      {
+        "stem": "IMG_9699",
+        "time": 112,
+        "label": "校內骨幹與無線配置"
+      },
+      {
+        "stem": "IMG_9699",
+        "time": 196,
+        "label": "偏遠支援與防護"
+      },
+      {
+        "stem": "IMG_9699",
+        "time": 252,
+        "label": "中心監測與機房限制"
+      },
+      {
+        "stem": "IMG_9699",
+        "time": 392,
+        "label": "現場排障與文件傳承"
+      },
+      {
+        "stem": "IMG_9700",
+        "time": 0,
+        "label": "委員意見"
+      },
+      {
+        "stem": "IMG_9703",
+        "time": 0,
+        "label": "花蓮縣補充說明與116年工作"
+      }
+    ],
+    "drive": {
+      "folder": "https://drive.google.com/drive/folders/17HOoILayVdt28ARYl4j2_IXm_ShKELyH",
+      "summary": {
+        "id": "1KS2tpilJpnFlsWfFvbaCHMQ10sb_bFQq",
+        "url": "https://docs.google.com/document/d/1KS2tpilJpnFlsWfFvbaCHMQ10sb_bFQq/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "reader": {
+        "id": "1iEsfSOI8Hn2JLhEZmM3j77CBW-gDTIJs",
+        "url": "https://docs.google.com/document/d/1iEsfSOI8Hn2JLhEZmM3j77CBW-gDTIJs/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "videos": {
+        "IMG_9699": {
+          "id": "1f4mPX7_gWj-pWJlnFJmWo-2xdgLA_kg4",
+          "url": "https://drive.google.com/file/d/1f4mPX7_gWj-pWJlnFJmWo-2xdgLA_kg4/view?usp=drivesdk"
+        },
+        "IMG_9700": {
+          "id": "1c7cTdOjR284Xh5R2Ef9Ab6QEu38bJ4fE",
+          "url": "https://drive.google.com/file/d/1c7cTdOjR284Xh5R2Ef9Ab6QEu38bJ4fE/view?usp=drivesdk"
+        },
+        "IMG_9703": {
+          "id": "1sr1WPtIhRne4YMceIpYfVrTFaH81avyM",
+          "url": "https://drive.google.com/file/d/1sr1WPtIhRne4YMceIpYfVrTFaH81avyM/view?usp=drivesdk"
+        }
+      }
+    }
+  },
+  {
+    "id": "taichung",
+    "name": "臺中市",
+    "en": "TAICHUNG",
+    "topic": "用監測與驗證連結數位服務",
+    "tags": [
+      "智慧網管",
+      "機房韌性",
+      "AI教學"
+    ],
+    "videos": [
+      [
+        "IMG_9701",
+        497.81,
+        "報告與現場討論",
+        [
+          122.02,
+          120.0,
+          120.0,
+          120.0,
+          15.81
+        ]
+      ],
+      [
+        "IMG_9702",
+        222.67000000000002,
+        "報告與現場討論",
+        [
+          122.02,
+          100.67
+        ]
+      ],
+      [
+        "IMG_9704",
+        487.6,
+        "報告與現場討論",
+        [
+          120.09,
+          122.02,
+          120.0,
+          120.0,
+          5.6
+        ]
+      ]
+    ],
+    "summary": "臺中市報告及現場討論摘要",
+    "reader": "臺中市報告_主題式知識讀本",
+    "points": [
+      [
+        "資料口徑",
+        "可用率、PUE、AP數及校數分別解讀，保留各服務母體。"
+      ],
+      [
+        "監測決策",
+        "39校分級、憑證提醒與測速，連結升速及維運處置。"
+      ],
+      [
+        "供電驗證",
+        "欠相、停電及復電測試需要紀錄，設備完成不等於驗證完成。"
+      ],
+      [
+        "AI方向",
+        "知識庫、登入與資料權限分開驗證，116年規劃保留時程。"
+      ]
+    ],
+    "note": "三檔不連續，不保證完整報告及全部問答；本書為畫面及關鍵發言整理，不是逐句校訂稿。姓名不清楚處用角色表示。",
+    "chapters": [
+      {
+        "stem": "IMG_9701",
+        "time": 0,
+        "label": "成果架構與關鍵維運指標"
+      },
+      {
+        "stem": "IMG_9701",
+        "time": 120,
+        "label": "監測分級與校端改善"
+      },
+      {
+        "stem": "IMG_9701",
+        "time": 230,
+        "label": "教師增能、AI及資安"
+      },
+      {
+        "stem": "IMG_9701",
+        "time": 420,
+        "label": "116年計畫與結語"
+      },
+      {
+        "stem": "IMG_9702",
+        "time": 0,
+        "label": "委員意見"
+      },
+      {
+        "stem": "IMG_9704",
+        "time": 0,
+        "label": "人力、服務校數及頻寬"
+      },
+      {
+        "stem": "IMG_9704",
+        "time": 168,
+        "label": "備援、電力改善與授權"
+      },
+      {
+        "stem": "IMG_9704",
+        "time": 336,
+        "label": "AI方向及智慧網管展示"
+      }
+    ],
+    "drive": {
+      "folder": "https://drive.google.com/drive/folders/1tJ9viJmszNpCpz-Ak0D8jodDM2-MijVS",
+      "summary": {
+        "id": "1kQBs66vuw8oNOITYcuXDqtGnXqXp-A-g",
+        "url": "https://docs.google.com/document/d/1kQBs66vuw8oNOITYcuXDqtGnXqXp-A-g/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "reader": {
+        "id": "1NQm6KooJBKucJLmQqLxETKJ1gwUdesUY",
+        "url": "https://docs.google.com/document/d/1NQm6KooJBKucJLmQqLxETKJ1gwUdesUY/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "videos": {
+        "IMG_9701": {
+          "id": "1tKVAz70TUykx-Ulb5YMKCYU2l0GBTNgj",
+          "url": "https://drive.google.com/file/d/1tKVAz70TUykx-Ulb5YMKCYU2l0GBTNgj/view?usp=drivesdk"
+        },
+        "IMG_9702": {
+          "id": "1mEzv7wyfk_M0p4MdLMlEHl4_5aNC9-3M",
+          "url": "https://drive.google.com/file/d/1mEzv7wyfk_M0p4MdLMlEHl4_5aNC9-3M/view?usp=drivesdk"
+        },
+        "IMG_9704": {
+          "id": "1rLRn_4tfHhlA7ccwa-_cDG4Ax4Fvma8U",
+          "url": "https://drive.google.com/file/d/1rLRn_4tfHhlA7ccwa-_cDG4Ax4Fvma8U/view?usp=drivesdk"
+        }
+      }
+    }
+  },
+  {
+    "id": "taoyuan",
+    "name": "桃園市",
+    "en": "TAOYUAN",
+    "topic": "架構調整與設備生命週期",
+    "tags": [
+      "網路架構",
+      "高可用性",
+      "設備生命週期"
+    ],
+    "videos": [
+      [
+        "IMG_9718",
+        689.33,
+        "報告與現場討論",
+        [
+          122.02,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          87.33
+        ]
+      ],
+      [
+        "IMG_9719",
+        468.57,
+        "接續討論，含新竹市HA畫面",
+        [
+          122.02,
+          120.0,
+          120.0,
+          106.6
+        ]
+      ]
+    ],
+    "summary": "桃園市報告及現場討論摘要",
+    "reader": "桃園市報告_主題式知識讀本",
+    "points": [
+      [
+        "分期架構",
+        "保留各階段設備角色，驗證可用性、成本與埠速目標。"
+      ],
+      [
+        "汰換排序",
+        "支援期限、備品與故障影響一起評估，不只看購置年份。"
+      ],
+      [
+        "持續服務",
+        "雙機之外還需切換測試、操作手冊與跨校支援。"
+      ],
+      [
+        "來源辨識",
+        "接續影片含新竹市HA畫面，另標來源，不混列桃園市成果。"
+      ]
+    ],
+    "note": "IMG_9719含新竹市HA簡報畫面及桃園市相關討論。畫面縣市、發言身分與成果歸屬分開記錄，未核實人名不補寫。",
+    "chapters": [
+      {
+        "stem": "IMG_9718",
+        "time": 0,
+        "label": "桃園市報告開場與架構調整"
+      },
+      {
+        "stem": "IMG_9718",
+        "time": 290,
+        "label": "學校核心交換器更新"
+      },
+      {
+        "stem": "IMG_9718",
+        "time": 390,
+        "label": "手冊、人力與支援相關審查討論"
+      },
+      {
+        "stem": "IMG_9719",
+        "time": 0,
+        "label": "新竹市HA畫面及接續討論"
+      },
+      {
+        "stem": "IMG_9719",
+        "time": 160,
+        "label": "切回架構說明及切換經驗"
+      },
+      {
+        "stem": "IMG_9719",
+        "time": 380,
+        "label": "共構網站及更新資源安排"
+      }
+    ],
+    "drive": {
+      "folder": "https://drive.google.com/drive/folders/1ZNHuFYFUSgmQohBTjasAY89jDFs2ETih",
+      "summary": {
+        "id": "1hx4kV_Z9UjhCMjFYxh7TyTz8CszRcXSM",
+        "url": "https://docs.google.com/document/d/1hx4kV_Z9UjhCMjFYxh7TyTz8CszRcXSM/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "reader": {
+        "id": "1ei1uYm2cLD-_SthrW5fM_3kKhq4CE54z",
+        "url": "https://docs.google.com/document/d/1ei1uYm2cLD-_SthrW5fM_3kKhq4CE54z/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "videos": {
+        "IMG_9718": {
+          "id": "1i0men-a2-jw2A6IIKLPIZWhniVwvILHK",
+          "url": "https://drive.google.com/file/d/1i0men-a2-jw2A6IIKLPIZWhniVwvILHK/view?usp=drivesdk"
+        },
+        "IMG_9719": {
+          "id": "1LjP8_ttCyt77Sws9Ay3q-QlS1MIWAvWk",
+          "url": "https://drive.google.com/file/d/1LjP8_ttCyt77Sws9Ay3q-QlS1MIWAvWk/view?usp=drivesdk"
+        }
+      }
+    }
+  },
+  {
+    "id": "keelung",
+    "name": "基隆市",
+    "en": "KEELUNG",
+    "topic": "帳號生命週期與網路韌性",
+    "tags": [
+      "帳號管理",
+      "分層防護",
+      "備援驗證"
+    ],
+    "videos": [
+      [
+        "IMG_9720",
+        648.83,
+        "報告與現場討論",
+        [
+          122.02,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          46.83
+        ]
+      ],
+      [
+        "IMG_9721",
+        425.53,
+        "報告與現場討論",
+        [
+          122.02,
+          120.0,
+          120.0,
+          63.53
+        ]
+      ]
+    ],
+    "summary": "基隆市報告及現場討論摘要",
+    "reader": "基隆市報告_主題式知識讀本",
+    "points": [
+      [
+        "帳號同步",
+        "到職、異動與離退都要核對應用狀態，地方密碼規則不直接等同通用標準。"
+      ],
+      [
+        "防護與備援",
+        "正常與替代路徑的連線、防護及日誌功能分別驗證。"
+      ],
+      [
+        "演練口徑",
+        "保留原頁2025/10/20與1h20m，不改寫為全市實際停機時間。"
+      ],
+      [
+        "維運傳承",
+        "研習參與率之外，透過文件試用與實作驗證能否接手。"
+      ]
+    ],
+    "note": "前後兩檔各自起算；同一張投影片停留不表示發言仍屬報告。依關鍵音訊確認部分邊界，非逐句人工校訂稿。",
+    "chapters": [
+      {
+        "stem": "IMG_9720",
+        "time": 0,
+        "label": "團隊進修與維運說明"
+      },
+      {
+        "stem": "IMG_9720",
+        "time": 110,
+        "label": "端點、主機及帳號管理"
+      },
+      {
+        "stem": "IMG_9720",
+        "time": 270,
+        "label": "網路架構、備援及精進"
+      },
+      {
+        "stem": "IMG_9720",
+        "time": 410,
+        "label": "智慧網管與無線測速"
+      },
+      {
+        "stem": "IMG_9720",
+        "time": 520,
+        "label": "結語與委員意見"
+      },
+      {
+        "stem": "IMG_9721",
+        "time": 0,
+        "label": "協作平台及文件傳承答覆"
+      },
+      {
+        "stem": "IMG_9721",
+        "time": 100,
+        "label": "身分確認、密碼及離退同步"
+      }
+    ],
+    "drive": {
+      "folder": "https://drive.google.com/drive/folders/1pSGt19_SBd3hehzomUTL2-Lqi2uaBs4x",
+      "summary": {
+        "id": "1Fio-LahDoWlN8_7ZMyjHpK1It7NlZYeY",
+        "url": "https://docs.google.com/document/d/1Fio-LahDoWlN8_7ZMyjHpK1It7NlZYeY/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "reader": {
+        "id": "1J1LrEoPDaCyXAfn05iOHApYQjs5BeMWg",
+        "url": "https://docs.google.com/document/d/1J1LrEoPDaCyXAfn05iOHApYQjs5BeMWg/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "videos": {
+        "IMG_9720": {
+          "id": "1Fs87czDHpovUAr8mo5jSI-BAgl3jmkuP",
+          "url": "https://drive.google.com/file/d/1Fs87czDHpovUAr8mo5jSI-BAgl3jmkuP/view?usp=drivesdk"
+        },
+        "IMG_9721": {
+          "id": "1fjX3eEcgJQ99b_i0w5wKAw99r9LFrTJU",
+          "url": "https://drive.google.com/file/d/1fjX3eEcgJQ99b_i0w5wKAw99r9LFrTJU/view?usp=drivesdk"
+        }
+      }
+    }
+  },
+  {
+    "id": "newtaipei",
+    "name": "新北市",
+    "en": "NEW TAIPEI",
+    "topic": "集中服務與資安工作流程",
+    "tags": [
+      "四路監測",
+      "光纖到班",
+      "教育數據"
+    ],
+    "videos": [
+      [
+        "IMG_9722",
+        661.9,
+        "報告與現場討論",
+        [
+          122.02,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          59.9
+        ]
+      ],
+      [
+        "IMG_9724",
+        500.91,
+        "報告與現場討論",
+        [
+          122.02,
+          120.0,
+          120.0,
+          120.0,
+          18.93
+        ]
+      ]
+    ],
+    "summary": "新北市報告及現場討論摘要",
+    "reader": "新北市報告_主題式知識讀本",
+    "points": [
+      [
+        "分路監測",
+        "業者與IPv4／IPv6各自觀測，常態探測與全速驗證分開。"
+      ],
+      [
+        "建設與驗收",
+        "309校為116年口述施作範圍，工程紀錄需接上維運清冊。"
+      ],
+      [
+        "工作量統計",
+        "3.5：1為溝通對檢測比例，不能解讀成攻擊倍數或防護效果。"
+      ],
+      [
+        "數據用途",
+        "平台使用率支援行政對話，學習成效仍需其他教學證據。"
+      ]
+    ],
+    "note": "9722與9724之間另有苗栗縣檔案，不保證無漏錄；本文以畫面與關鍵音訊抽查整理，非逐字稿。",
+    "chapters": [
+      {
+        "stem": "IMG_9722",
+        "time": 0,
+        "label": "治理架構、數位服務與AI支持"
+      },
+      {
+        "stem": "IMG_9722",
+        "time": 180,
+        "label": "四路監測與連線品質"
+      },
+      {
+        "stem": "IMG_9722",
+        "time": 340,
+        "label": "集中服務與光纖到班方向"
+      },
+      {
+        "stem": "IMG_9722",
+        "time": 510,
+        "label": "委員意見"
+      },
+      {
+        "stem": "IMG_9724",
+        "time": 0,
+        "label": "資安預警與溝通成本補充"
+      },
+      {
+        "stem": "IMG_9724",
+        "time": 200,
+        "label": "網管擴充與身分介接"
+      },
+      {
+        "stem": "IMG_9724",
+        "time": 340,
+        "label": "教育服務及數據分析展示"
+      }
+    ],
+    "drive": {
+      "folder": "https://drive.google.com/drive/folders/1VJ5RwT6ID90PlNXnGWe8W6GDfbF9cOC5",
+      "summary": {
+        "id": "1rxOpdio-GMHOqTg4XO40m3hEjzyfSuFQ",
+        "url": "https://docs.google.com/document/d/1rxOpdio-GMHOqTg4XO40m3hEjzyfSuFQ/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "reader": {
+        "id": "1XgN56mLlfB4rKCw7Db_UcCmMLhhpLHHl",
+        "url": "https://docs.google.com/document/d/1XgN56mLlfB4rKCw7Db_UcCmMLhhpLHHl/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "videos": {
+        "IMG_9722": {
+          "id": "1qkMkoQb2K0r7z-8qh51kLXFISfx1I89B",
+          "url": "https://drive.google.com/file/d/1qkMkoQb2K0r7z-8qh51kLXFISfx1I89B/view?usp=drivesdk"
+        },
+        "IMG_9724": {
+          "id": "1rgiztbTTbW5oZQoFJCeYX9QH1Em_7Lpb",
+          "url": "https://drive.google.com/file/d/1rgiztbTTbW5oZQoFJCeYX9QH1Em_7Lpb/view?usp=drivesdk"
+        }
+      }
+    }
+  },
+  {
+    "id": "miaoli",
+    "name": "苗栗縣",
+    "en": "MIAOLI",
+    "topic": "集中維運與真實排障案例",
+    "tags": [
+      "AI日誌分析",
+      "動態連網",
+      "IPv6排障"
+    ],
+    "videos": [
+      [
+        "IMG_9723",
+        660.67,
+        "報告與現場討論",
+        [
+          122.02,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          58.67
+        ]
+      ],
+      [
+        "IMG_9725",
+        495.21,
+        "報告與現場討論",
+        [
+          122.02,
+          120.0,
+          120.0,
+          120.0,
+          13.2
+        ]
+      ]
+    ],
+    "summary": "苗栗縣報告及現場討論摘要",
+    "reader": "苗栗縣報告_主題式知識讀本",
+    "points": [
+      [
+        "集中維護",
+        "DNS、版本、認證及備援各有進度，不以功能清單代替完成驗證。"
+      ],
+      [
+        "AI與日誌",
+        "分析結果需指向來源與人工確認，異常不直接等於新漏洞。"
+      ],
+      [
+        "動態QR Code",
+        "投影片每日4次、口述每4小時，保留排程差異待核對。"
+      ],
+      [
+        "故障界線",
+        "IPv4與IPv6分別測試；重啟恢復與後續更換不直接證明根因。"
+      ]
+    ],
+    "note": "9723與9725之間另有新北市影片，不視為無縫接續。依畫面及關鍵音訊整理，未作全片逐句人工校訂。",
+    "chapters": [
+      {
+        "stem": "IMG_9723",
+        "time": 0,
+        "label": "報告開場與例行網路維運"
+      },
+      {
+        "stem": "IMG_9723",
+        "time": 150,
+        "label": "集中服務、OpenID與骨幹規劃"
+      },
+      {
+        "stem": "IMG_9723",
+        "time": 370,
+        "label": "資安、DNS Log與AI分析"
+      },
+      {
+        "stem": "IMG_9723",
+        "time": 500,
+        "label": "委員意見"
+      },
+      {
+        "stem": "IMG_9725",
+        "time": 0,
+        "label": "QR Code連網補充"
+      },
+      {
+        "stem": "IMG_9725",
+        "time": 150,
+        "label": "流量與IPv6案例展示"
+      },
+      {
+        "stem": "IMG_9725",
+        "time": 340,
+        "label": "日誌與設備異常補充"
+      }
+    ],
+    "drive": {
+      "folder": "https://drive.google.com/drive/folders/1GipEBzgFGwAMxOEOyZD-u7Tleiv80hkI",
+      "summary": {
+        "id": "1uagzfOyGGBXY-W0fFZUyepkGVM0bu2n5",
+        "url": "https://docs.google.com/document/d/1uagzfOyGGBXY-W0fFZUyepkGVM0bu2n5/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "reader": {
+        "id": "1rPHExTtPBrl5YHCKu2lejUGegeKT2TeX",
+        "url": "https://docs.google.com/document/d/1rPHExTtPBrl5YHCKu2lejUGegeKT2TeX/edit?usp=drivesdk&ouid=105323508873316719973&rtpof=true&sd=true"
+      },
+      "videos": {
+        "IMG_9723": {
+          "id": "1_iJhMcjH_lBt9bPO_H6tfGjCeH9iszf-",
+          "url": "https://drive.google.com/file/d/1_iJhMcjH_lBt9bPO_H6tfGjCeH9iszf-/view?usp=drivesdk"
+        },
+        "IMG_9725": {
+          "id": "1aR0W42Vr6RSDA2UlVYb5avvAO23zT3yd",
+          "url": "https://drive.google.com/file/d/1aR0W42Vr6RSDA2UlVYb5avvAO23zT3yd/view?usp=drivesdk"
+        }
+      }
+    }
+  }
+]
